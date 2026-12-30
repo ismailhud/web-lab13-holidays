@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/<ismailhud>/web-lab13-holidays/actions/workflows/ci.yml/badge.svg)
 
-**Live:** https://LIVE-LINK-HERE
+**Live:** https://web-lab13-holidays-production-d6689e4c.up.railway.app
 
 A small app: the page calls our own endpoint `api/holidays.php?country=BA&year=2027`,
 which calls the Nager.Date API and returns only what the page needs as JSON.
